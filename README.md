@@ -1,6 +1,8 @@
 # EquityLab
 
-**Which operating assumptions would justify a company's share price?** EquityLab is an interactive discounted cash flow model by [Rithik Myla](https://github.com/29rithik). It lets an analyst build a valuation, compare three investment cases and show what would change the conclusion.
+**Which operating assumptions would justify a company's share price?** EquityLab is an interactive discounted cash flow model. It lets an analyst build a valuation, compare three investment cases and show what would change the conclusion.
+
+https://29rithik.github.io/EquityLab/
 
 Open `index.html` in a browser to try the General Mills case. No installation, account or API key is needed. The Python edition adds SEC filing lookup by ticker or company name.
 
