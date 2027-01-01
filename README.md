@@ -1,6 +1,7 @@
 # EquityLab
 
-**Which operating assumptions would justify a company's share price?** EquityLab is an interactive discounted cash flow model. It lets an analyst build a valuation, compare three investment cases and show what would change the conclusion.
+**Which operating assumptions would justify a company's share price?** 
+EquityLab is an interactive discounted cash flow model. It lets an analyst build a valuation, compare three investment cases and show what would change the conclusion.
 
 https://29rithik.github.io/EquityLab/
 
