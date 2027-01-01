@@ -90,10 +90,6 @@ python rithiks_dcf_auto_sync_v2.py --test
 
 Run the same file with `--html` to create `EquityLab-offline.html`. The optional legacy Python endpoint for seven-sheet workbooks requires XlsxWriter. The dashboard's nine-sheet export works without it.
 
-## Publish on GitHub Pages
-
-Keep the website file named exactly `index.html` at the root of the publishing branch. Under **Settings → Pages**, choose **Deploy from a branch**, select **main** and **/(root)**, and save. [GitHub Pages setup guide](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
-
 ## Scope
 
 This educational model is intended for operating companies with sustainable positive cash flows. Adjust for nonoperating investments, leases, pensions, unusual charges, acquisitions and divestitures where appropriate. The forecast assumes stable operating ratios, immediate tax effects and no midyear discounting. Banks, insurers and REITs typically require specialized methods. The sample is a historical exercise and provides no current recommendation.
